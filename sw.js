@@ -1,8 +1,8 @@
 /* Vite 在构建时填入本站的静态文件清单，部署目录由注册作用域决定。 */
 const SCOPE = self.registration.scope;
 const PREFIX = 'xiaobai-shell:' + SCOPE + ':';
-const CACHE = PREFIX + '2.17.0-7c9b6f5b89f234e9';
-const FILES = ["assets/index-5Guc7zZV.js","assets/index-BoybyjBl.css","auction.webp","icon-192.png","icon-512.png","icon-maskable-512.png","images/char1_chibi.png","images/char2_chibi.png","images/char2_front.png","images/char3_chibi.png","images/char4_chibi.png","images/char5_chibi.png","images/char6_chibi.png","images/char7_chibi.png","images/market-banner.webp","images/merchant-accept.webp","images/merchant-refuse.webp","images/npc_silhouette.png","images/role-1.webp","images/role-2.webp","images/role-3.webp","images/role-4.webp","images/role-5.webp","images/role-6.webp","images/role-7.webp","images/traveler.webp","journey.webp","manifest.webmanifest"];
+const CACHE = PREFIX + '2.17.0-3510dcae90357efe';
+const FILES = ["assets/index-BoybyjBl.css","assets/index-RLewXA5Y.js","auction.webp","icon-192.png","icon-512.png","icon-maskable-512.png","images/char1_chibi.png","images/char2_chibi.png","images/char2_front.png","images/char3_chibi.png","images/char4_chibi.png","images/char5_chibi.png","images/char6_chibi.png","images/char7_chibi.png","images/market-banner.webp","images/merchant-accept.webp","images/merchant-refuse.webp","images/npc_silhouette.png","images/role-1.webp","images/role-2.webp","images/role-3.webp","images/role-4.webp","images/role-5.webp","images/role-6.webp","images/role-7.webp","images/traveler.webp","journey.webp","manifest.webmanifest"];
 const ASSETS = new Set(FILES.map(file => new URL(file, SCOPE).href));
 
 self.addEventListener('install', event => {
